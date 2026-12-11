@@ -1,0 +1,15 @@
+{
+  "itemGroup.apocalypse_tab": "Апокалипсис: Оружие и Экипировка",
+  "block.apocalypse.barbed_wire": "Колючая проволока",
+  "block.apocalypse.sandbag": "Мешки с песком",
+  "item.apocalypse.ammo_9mm": "Патроны 9mm",
+  "item.apocalypse.ammo_545": "Патроны 5.45mm",
+  "item.apocalypse.weapon_parts": "Оружейные детали",
+  "item.apocalypse.pistol_m1911": "Пистолет M1911",
+  "item.apocalypse.rifle_ak74": "Штурмовая винтовка АК-74",
+  "item.apocalypse.tactical_helmet": "Тактический шлем",
+  "item.apocalypse.tactical_chestplate": "Тактический бронежилет",
+  "item.apocalypse.tactical_leggings": "Тактические штаны",
+  "item.apocalypse.tactical_boots": "Тактические ботинки",
+  "entity.apocalypse.apocalypse_zombie": "Заражённый"
+}
