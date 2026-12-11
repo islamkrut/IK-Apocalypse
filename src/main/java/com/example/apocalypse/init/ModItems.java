@@ -21,17 +21,6 @@ public class ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, ApocalypseMod.MOD_ID);
 
-    public static final IArmorMaterial TACTICAL_ARMOR = new CustomArmorMaterial(
-            ApocalypseMod.MOD_ID + ":tactical",
-            18,
-            new int[]{3, 6, 8, 3},
-            12,
-            SoundEvents.ARMOR_EQUIP_IRON,
-            2.0F,
-            0.1F,
-            () -> Ingredient.of(AMMO_545.get())
-    );
-
     // Блоки в инвентаре
     public static final RegistryObject<Item> BARBED_WIRE_ITEM = ITEMS.register("barbed_wire",
             () -> new BlockItem(ModBlocks.BARBED_WIRE.get(), new Item.Properties().tab(ApocalypseMod.APOCALYPSE_TAB)));
@@ -45,6 +34,18 @@ public class ModItems {
             () -> new Item(new Item.Properties().tab(ApocalypseMod.APOCALYPSE_TAB).stacksTo(64)));
     public static final RegistryObject<Item> WEAPON_PARTS = ITEMS.register("weapon_parts",
             () -> new Item(new Item.Properties().tab(ApocalypseMod.APOCALYPSE_TAB).stacksTo(64)));
+
+    // Материал тактической брони (объявлен после AMMO_545)
+    public static final IArmorMaterial TACTICAL_ARMOR = new CustomArmorMaterial(
+            ApocalypseMod.MOD_ID + ":tactical",
+            18,
+            new int[]{3, 6, 8, 3},
+            12,
+            SoundEvents.ARMOR_EQUIP_IRON,
+            2.0F,
+            0.1F,
+            () -> Ingredient.of(AMMO_545.get())
+    );
 
     // Оружие
     public static final RegistryObject<Item> PISTOL_M1911 = ITEMS.register("pistol_m1911",
