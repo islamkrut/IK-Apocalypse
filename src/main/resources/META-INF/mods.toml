@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="apocalypse"
+version="1.0.0"
+displayName="Apocalypse Arsenal & Cities"
+description='''
+Zombie apocalypse mod for 1.16.5 with firearms, tactical gear, smart zombies, barbwires, and ruined cities.
+'''
+
+[[dependencies.apocalypse]]
+modId="forge"
+mandatory=true
+versionRange="[36.2.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.apocalypse]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"
