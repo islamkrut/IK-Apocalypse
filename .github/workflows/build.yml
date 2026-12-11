@@ -1,4 +1,4 @@
-name: Build Forge 1.16.5 Mod
+name: Build IK-Apocalypse (1.16.5 Forge)
 
 on:
   push:
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Setup Java 8
@@ -26,6 +26,12 @@ jobs:
         run: ./gradlew build --no-daemon
 
       - name: Upload JAR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: IK-Apocalypse-1.16.5
+          path: build/libs/*.jar
+          if-no-files-found: error
+
         uses: actions/upload-artifact@v4
         with:
           name: apocalypse-mod-1.16.5
